@@ -10,6 +10,7 @@
   },
   "cores": {
     "marca": "#6e3b4e",
+    "destaque": "#1f9d55",
     "fundo_suave": ""
   },
   "contato": {
@@ -25,12 +26,13 @@
     "descricao": "Design, micropigmentação fio a fio e reconstrução de sobrancelhas com resultado natural. Agende sua avaliação pelo WhatsApp."
   },
   "abertura": {
-    "titulo": "Sobrancelhas que parecem suas, só que no melhor dia.",
-    "texto": "Micropigmentação fio a fio e design pensados para o seu rosto, com resultado natural que dura meses e dispensa o lápis de manhã.",
-    "botao": "Agendar avaliação",
+    "titulo": "Micropigmentação de sobrancelhas fio a fio em Belo Horizonte",
+    "texto": "Sobrancelhas naturais, desenhadas para o seu rosto, que duram de 8 a 12 meses sem lápis nem retoque diário.",
+    "botao": "Agendar minha avaliação",
     "foto": "",
+    "foto_no_topo": false,
     "selo": {
-      "destaque": "+3.000 atendimentos.",
+      "destaque": "+3.000 clientes atendidas.",
       "texto": " Formada pelo Método Túlio Cotta."
     }
   },
@@ -79,26 +81,62 @@
     }
   ],
   "etapas": [
-    { "titulo": "Avaliação", "texto": "Conversamos sobre o que você quer e analiso seu rosto, sua pele e seus fios." },
-    { "titulo": "Desenho", "texto": "Faço a marcação sob medida e retiro só os fios que atrapalham o desenho." },
-    { "titulo": "Sua aprovação", "texto": "Você vê o desenho no espelho e só seguimos quando estiver do seu jeito." },
-    { "titulo": "Procedimento", "texto": "Aplicação da técnica escolhida, com anestésico tópico para o seu conforto." }
+    {
+      "titulo": "Avaliação",
+      "texto": "Conversamos sobre o que você quer e analiso seu rosto, sua pele e seus fios."
+    },
+    {
+      "titulo": "Desenho",
+      "texto": "Faço a marcação sob medida e retiro só os fios que atrapalham o desenho."
+    },
+    {
+      "titulo": "Sua aprovação",
+      "texto": "Você vê o desenho no espelho e só seguimos quando estiver do seu jeito."
+    },
+    {
+      "titulo": "Procedimento",
+      "texto": "Aplicação da técnica escolhida, com anestésico tópico para o seu conforto."
+    }
   ],
   "resultados": [
-    { "imagem": "", "legenda": "Fio a fio, primeira sessão" },
-    { "imagem": "", "legenda": "Reconstrução 360 Brows" },
-    { "imagem": "", "legenda": "Correção de micropigmentação antiga" },
-    { "imagem": "", "legenda": "Design com henna" },
-    { "imagem": "", "legenda": "Micropigmentação labial" },
-    { "imagem": "", "legenda": "Fio a fio, após o retoque" }
+    {
+      "imagem": "",
+      "legenda": "Fio a fio, primeira sessão"
+    },
+    {
+      "imagem": "",
+      "legenda": "Reconstrução 360 Brows"
+    },
+    {
+      "imagem": "",
+      "legenda": "Correção de micropigmentação antiga"
+    },
+    {
+      "imagem": "",
+      "legenda": "Design com henna"
+    },
+    {
+      "imagem": "",
+      "legenda": "Micropigmentação labial"
+    },
+    {
+      "imagem": "",
+      "legenda": "Fio a fio, após o retoque"
+    }
   ],
   "sobre": {
     "titulo": "Prazer, sou a Marina",
     "foto": "",
     "texto": "Comecei atendendo amigas em casa e há sete anos me dedico só a sobrancelhas. Hoje atendo no meu studio no centro de BH.\n\nAcredito que a sobrancelha certa é a que combina com você, não a que está na moda. Por isso não tenho um desenho pronto: cada cliente sai com um desenho feito para o próprio rosto.",
     "numeros": [
-      { "valor": "7 anos", "rotulo": "de experiência" },
-      { "valor": "+3.000", "rotulo": "clientes atendidas" }
+      {
+        "valor": "7 anos",
+        "rotulo": "de experiência"
+      },
+      {
+        "valor": "+3.000",
+        "rotulo": "clientes atendidas"
+      }
     ],
     "formacoes": [
       "Reconstrução 360 Brows, Túlio Cotta",
@@ -107,15 +145,36 @@
     ]
   },
   "depoimentos": [
-    { "texto": "Parei de usar lápis no mesmo dia. Todo mundo acha que é minha sobrancelha natural.", "nome": "Camila R." },
-    { "texto": "Eu tinha muita falha por causa de anos tirando demais. A Marina devolveu o formato que eu tinha antes.", "nome": "Juliana P." }
+    {
+      "texto": "Parei de usar lápis no mesmo dia. Todo mundo acha que é minha sobrancelha natural.",
+      "nome": "Camila R."
+    },
+    {
+      "texto": "Eu tinha muita falha por causa de anos tirando demais. A Marina devolveu o formato que eu tinha antes.",
+      "nome": "Juliana P."
+    }
   ],
   "perguntas": [
-    { "pergunta": "Dói?", "resposta": "Usamos anestésico tópico. A maioria das clientes sente só um leve incômodo." },
-    { "pergunta": "Quanto tempo dura?", "resposta": "Depende da técnica e da sua pele. O fio a fio costuma durar de 8 a 12 meses." },
-    { "pergunta": "Precisa de retoque?", "resposta": "Sim, um retoque de 30 a 40 dias depois ajusta a cor e preenche onde a pele absorveu menos pigmento." },
-    { "pergunta": "Quais os cuidados depois?", "resposta": "Nos primeiros 7 dias, evite sol, piscina, mar e maquiagem na região. Passo todas as orientações por escrito no dia." },
-    { "pergunta": "Quem não pode fazer?", "resposta": "Gestantes, lactantes e pessoas em alguns tratamentos devem esperar. Na avaliação eu verifico o seu caso." }
+    {
+      "pergunta": "Dói?",
+      "resposta": "Usamos anestésico tópico. A maioria das clientes sente só um leve incômodo."
+    },
+    {
+      "pergunta": "Quanto tempo dura?",
+      "resposta": "Depende da técnica e da sua pele. O fio a fio costuma durar de 8 a 12 meses."
+    },
+    {
+      "pergunta": "Precisa de retoque?",
+      "resposta": "Sim, um retoque de 30 a 40 dias depois ajusta a cor e preenche onde a pele absorveu menos pigmento."
+    },
+    {
+      "pergunta": "Quais os cuidados depois?",
+      "resposta": "Nos primeiros 7 dias, evite sol, piscina, mar e maquiagem na região. Passo todas as orientações por escrito no dia."
+    },
+    {
+      "pergunta": "Quem não pode fazer?",
+      "resposta": "Gestantes, lactantes e pessoas em alguns tratamentos devem esperar. Na avaliação eu verifico o seu caso."
+    }
   ],
   "final": {
     "titulo": "Vamos desenhar a sua sobrancelha?",

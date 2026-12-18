@@ -64,6 +64,7 @@ function gerar(slug) {
     arquivo && existentes.has(arquivo) ? `imagens/${arquivo}` : provisoria(destino, nomeProv, rotulo, w, h, cor);
 
   const zap = (msg) => linkZap(d.contato.whatsapp, msg || d.contato.mensagem_whatsapp);
+  const destaque = d.cores?.destaque || "#1f9d55";
   const marcaEscura = misturar(cor, "#000000", 0.22);
   const contraste = luminancia(cor) > 0.45 ? "#2a1f1c" : "#ffffff";
   const pele = d.cores?.fundo_suave || misturar(cor, "#ffffff", 0.9);
@@ -131,7 +132,7 @@ function gerar(slug) {
 <meta property="og:image" content="${img(d.abertura.foto, "retrato", "Sua foto aqui")}">
 ${d.marca.favicon && existentes.has(d.marca.favicon) ? `<link rel="icon" href="imagens/${esc(d.marca.favicon)}">` : ""}
 <link rel="stylesheet" href="estilo.css">
-<style>:root{--marca:${cor};--marca-escura:${marcaEscura};--marca-contraste:${contraste};--pele:${pele};}</style>
+<style>:root{--destaque:${destaque};--destaque-contraste:${luminancia(destaque) > 0.45 ? "#2a1f1c" : "#ffffff"};--marca:${cor};--marca-escura:${marcaEscura};--marca-contraste:${contraste};--pele:${pele};}</style>
 </head>
 <body>
 
@@ -146,20 +147,13 @@ ${d.marca.favicon && existentes.has(d.marca.favicon) ? `<link rel="icon" href="i
 <main id="inicio">
   <section class="abertura">
     <div class="container">
-      <div>
-        <p class="abertura__nome">${esc(d.marca.nome_profissional)}, ${esc(d.marca.especialidade)} em ${esc(d.marca.cidade)}</p>
-        <h1>${esc(d.abertura.titulo)}</h1>
-        ${fio}
-        <p class="abertura__texto">${esc(d.abertura.texto)}</p>
-        <div class="abertura__acoes">
-          <a class="botao" href="${zap()}" target="_blank" rel="noopener">${iconeZap}${esc(d.abertura.botao || "Agendar avaliação")}</a>
-          ${d.servicos?.length ? `<a class="botao botao--contorno" href="#servicos">Ver serviços</a>` : ""}
-        </div>
-        ${d.abertura.selo ? `<p class="abertura__selo">${d.abertura.selo.destaque ? `<strong>${esc(d.abertura.selo.destaque)}</strong>` : ""}${esc(d.abertura.selo.texto || "")}</p>` : ""}
-      </div>
-      <div class="espelho">
-        <img src="${img(d.abertura.foto, "retrato", "Sua foto aqui")}" alt="${esc(d.marca.nome_profissional)}" width="640" height="800" fetchpriority="high">
-      </div>
+      ${d.abertura.foto_no_topo ? `<img class="abertura__foto" src="${img(d.abertura.foto, "retrato", "Sua foto aqui")}" alt="${esc(d.marca.nome_profissional)}" width="200" height="250" fetchpriority="high">` : ""}
+      <p class="abertura__nome">${esc(d.marca.nome_profissional)}, ${esc(d.marca.especialidade)} em ${esc(d.marca.cidade)}</p>
+      <h1>${esc(d.abertura.titulo)}</h1>
+      ${fio}
+      <p class="abertura__texto">${esc(d.abertura.texto)}</p>
+      <a class="botao botao--destaque" href="${zap()}" target="_blank" rel="noopener">${iconeZap}${esc(d.abertura.botao || "Agendar minha avaliação")}</a>
+      ${d.abertura.selo ? `<p class="abertura__selo">${d.abertura.selo.destaque ? `<strong>${esc(d.abertura.selo.destaque)}</strong>` : ""}${esc(d.abertura.selo.texto || "")}</p>` : ""}
     </div>
   </section>
 

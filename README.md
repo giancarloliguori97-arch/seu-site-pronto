@@ -17,7 +17,7 @@ sites/<slug>/              site pronto de cada uma (é o que vai pro ar e o que 
 
 1. Copie a pasta `clientes/exemplo-marina-alves` e renomeie com o nome dela, sem acento e com hífen (ex.: `clientes/ana-souza`).
 2. Coloque as fotos e a logo em `clientes/ana-souza/imagens/`.
-3. Edite `dados.json` com as respostas do formulário (veja `FORMULARIO.md`). Nos campos de imagem, escreva só o nome do arquivo (ex.: `"foto": "retrato.jpg"`). Campo de imagem vazio vira uma imagem provisória.
+3. Edite `dados.json` com as respostas do formulário (veja `FORMULARIO.md`). Nos campos de imagem, escreva só o nome do arquivo (ex.: `"foto": "retrato.jpg"`). Campo de imagem vazio vira uma imagem provisória. Para mostrar a foto dela no topo, use `"foto_no_topo": true`. A cor do botão principal fica em `cores.destaque` (padrão: verde).
 4. Rode `node gerar.mjs ana-souza` (ou só `node gerar.mjs` para gerar todas).
 5. Faça commit e push. A Vercel publica sozinha em `https://<projeto>.vercel.app/ana-souza`.
 
