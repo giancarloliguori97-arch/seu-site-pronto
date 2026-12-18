@@ -34,3 +34,7 @@ A pasta `sites/<slug>/` é autocontida (HTML, CSS, fontes e imagens com caminhos
 ## Vercel
 
 O `vercel.json` já configura tudo: a Vercel roda `node gerar.mjs` e publica a pasta `sites/`. A raiz mostra uma lista interna dos sites (marcada para não aparecer no Google).
+
+## Projetos na Vercel (time SEU FUNIL PRONTO)
+
+Cada profissional tem um projeto próprio na Vercel, apontando para a pasta `sites/<slug>`. Todo push no `main` atualiza todos. Para uma nova ganhadora: gere o site, faça push e crie um projeto novo na Vercel com Root Directory `sites/<slug>`.
