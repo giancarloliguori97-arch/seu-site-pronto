@@ -1,0 +1,125 @@
+{
+  "marca": {
+    "nome_profissional": "Marina Alves",
+    "nome_studio": "Marina Alves Brows",
+    "especialidade": "especialista em sobrancelhas",
+    "cidade": "Belo Horizonte",
+    "logo": "",
+    "favicon": "",
+    "cnpj": ""
+  },
+  "cores": {
+    "marca": "#6e3b4e",
+    "fundo_suave": ""
+  },
+  "contato": {
+    "whatsapp": "5531999999999",
+    "whatsapp_exibicao": "(31) 99999-9999",
+    "mensagem_whatsapp": "Olá, Marina! Vi seu site e quero agendar uma avaliação.",
+    "instagram": "@marinaalves.brows",
+    "endereco": "Rua da Bahia, 1000, Sala 501, Centro, Belo Horizonte, MG",
+    "horario": "Segunda a sexta, das 9h às 19h. Sábado, das 9h às 14h."
+  },
+  "seo": {
+    "titulo": "Marina Alves Brows | Sobrancelhas e micropigmentação em Belo Horizonte",
+    "descricao": "Design, micropigmentação fio a fio e reconstrução de sobrancelhas com resultado natural. Agende sua avaliação pelo WhatsApp."
+  },
+  "abertura": {
+    "titulo": "Sobrancelhas que parecem suas, só que no melhor dia.",
+    "texto": "Micropigmentação fio a fio e design pensados para o seu rosto, com resultado natural que dura meses e dispensa o lápis de manhã.",
+    "botao": "Agendar avaliação",
+    "foto": "",
+    "selo": {
+      "destaque": "+3.000 atendimentos.",
+      "texto": " Formada pelo Método Túlio Cotta."
+    }
+  },
+  "secoes": {
+    "servicos_titulo": "Serviços",
+    "servicos_intro": "Todo atendimento começa por uma avaliação do seu rosto, da sua pele e dos seus fios. Só então escolhemos a técnica.",
+    "etapas_titulo": "Como funciona o atendimento",
+    "etapas_intro": "",
+    "resultados_titulo": "Resultados de clientes",
+    "resultados_intro": "Fotos reais, sem filtro, tiradas no studio.",
+    "depoimentos_titulo": "O que dizem as clientes",
+    "perguntas_titulo": "Dúvidas frequentes"
+  },
+  "servicos": [
+    {
+      "nome": "Micropigmentação fio a fio",
+      "descricao": "Fios desenhados um a um, na direção dos seus pelos, para preencher falhas e dar forma sem aspecto de tatuagem.",
+      "duracao": "cerca de 2h",
+      "durabilidade": "8 a 12 meses",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Reconstrução 360 Brows",
+      "descricao": "Para quem perdeu fios ou tem sobrancelhas muito ralas. Trabalha o folículo para estimular o crescimento junto com a definição do desenho.",
+      "duracao": "cerca de 1h30",
+      "durabilidade": "conforme protocolo",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Design de sobrancelhas",
+      "descricao": "Mapeamento do rosto, remoção só dos fios necessários e acabamento com henna ou coloração, se fizer sentido para você.",
+      "duracao": "cerca de 40 min",
+      "durabilidade": "3 a 4 semanas",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Micropigmentação labial",
+      "descricao": "Devolve cor e contorno aos lábios com um tom escolhido junto com você, do mais discreto ao mais marcado.",
+      "duracao": "cerca de 2h",
+      "durabilidade": "1 a 2 anos",
+      "preco": "",
+      "imagem": ""
+    }
+  ],
+  "etapas": [
+    { "titulo": "Avaliação", "texto": "Conversamos sobre o que você quer e analiso seu rosto, sua pele e seus fios." },
+    { "titulo": "Desenho", "texto": "Faço a marcação sob medida e retiro só os fios que atrapalham o desenho." },
+    { "titulo": "Sua aprovação", "texto": "Você vê o desenho no espelho e só seguimos quando estiver do seu jeito." },
+    { "titulo": "Procedimento", "texto": "Aplicação da técnica escolhida, com anestésico tópico para o seu conforto." }
+  ],
+  "resultados": [
+    { "imagem": "", "legenda": "Fio a fio, primeira sessão" },
+    { "imagem": "", "legenda": "Reconstrução 360 Brows" },
+    { "imagem": "", "legenda": "Correção de micropigmentação antiga" },
+    { "imagem": "", "legenda": "Design com henna" },
+    { "imagem": "", "legenda": "Micropigmentação labial" },
+    { "imagem": "", "legenda": "Fio a fio, após o retoque" }
+  ],
+  "sobre": {
+    "titulo": "Prazer, sou a Marina",
+    "foto": "",
+    "texto": "Comecei atendendo amigas em casa e há sete anos me dedico só a sobrancelhas. Hoje atendo no meu studio no centro de BH.\n\nAcredito que a sobrancelha certa é a que combina com você, não a que está na moda. Por isso não tenho um desenho pronto: cada cliente sai com um desenho feito para o próprio rosto.",
+    "numeros": [
+      { "valor": "7 anos", "rotulo": "de experiência" },
+      { "valor": "+3.000", "rotulo": "clientes atendidas" }
+    ],
+    "formacoes": [
+      "Reconstrução 360 Brows, Túlio Cotta",
+      "Be Brows, fio a fio, Túlio Cotta",
+      "Micropigmentação labial, Be Lips"
+    ]
+  },
+  "depoimentos": [
+    { "texto": "Parei de usar lápis no mesmo dia. Todo mundo acha que é minha sobrancelha natural.", "nome": "Camila R." },
+    { "texto": "Eu tinha muita falha por causa de anos tirando demais. A Marina devolveu o formato que eu tinha antes.", "nome": "Juliana P." }
+  ],
+  "perguntas": [
+    { "pergunta": "Dói?", "resposta": "Usamos anestésico tópico. A maioria das clientes sente só um leve incômodo." },
+    { "pergunta": "Quanto tempo dura?", "resposta": "Depende da técnica e da sua pele. O fio a fio costuma durar de 8 a 12 meses." },
+    { "pergunta": "Precisa de retoque?", "resposta": "Sim, um retoque de 30 a 40 dias depois ajusta a cor e preenche onde a pele absorveu menos pigmento." },
+    { "pergunta": "Quais os cuidados depois?", "resposta": "Nos primeiros 7 dias, evite sol, piscina, mar e maquiagem na região. Passo todas as orientações por escrito no dia." },
+    { "pergunta": "Quem não pode fazer?", "resposta": "Gestantes, lactantes e pessoas em alguns tratamentos devem esperar. Na avaliação eu verifico o seu caso." }
+  ],
+  "final": {
+    "titulo": "Vamos desenhar a sua sobrancelha?",
+    "texto": "A avaliação é o primeiro passo. Me chama no WhatsApp e escolhemos o melhor horário para você.",
+    "botao": "Agendar minha avaliação"
+  }
+}
