@@ -1,5 +1,0 @@
-{
-  "buildCommand": "node gerar.mjs",
-  "outputDirectory": "sites",
-  "cleanUrls": true
-}

@@ -19,7 +19,7 @@ sites/<slug>/              site pronto de cada uma (é o que vai pro ar e o que 
 2. Coloque as fotos e a logo em `clientes/ana-souza/imagens/`.
 3. Edite `dados.json` com as respostas do formulário (veja `FORMULARIO.md`). Nos campos de imagem, escreva só o nome do arquivo (ex.: `"foto": "retrato.jpg"`). Campo de imagem vazio vira uma imagem provisória. Para mostrar a foto dela no topo, use `"foto_no_topo": true`. A cor do botão principal fica em `cores.destaque` (padrão: verde).
 4. Rode `node gerar.mjs ana-souza` (ou só `node gerar.mjs` para gerar todas).
-5. Faça commit e push. A Vercel publica sozinha em `https://<projeto>.vercel.app/ana-souza`.
+5. Faça commit e push. Os projetos já existentes na Vercel se atualizam sozinhos.
 
 Seções sem conteúdo (serviços, etapas, resultados, depoimentos, dúvidas) somem do site e do menu automaticamente.
 
@@ -33,7 +33,7 @@ A pasta `sites/<slug>/` é autocontida (HTML, CSS, fontes e imagens com caminhos
 
 ## Vercel
 
-O `vercel.json` já configura tudo: a Vercel roda `node gerar.mjs` e publica a pasta `sites/`. A raiz mostra uma lista interna dos sites (marcada para não aparecer no Google).
+A Vercel não roda nada: ela publica direto a pasta `sites/<slug>` que já está no repositório. Por isso, sempre rode `node gerar.mjs` antes do commit.
 
 ## Projetos na Vercel (time SEU FUNIL PRONTO)
 
