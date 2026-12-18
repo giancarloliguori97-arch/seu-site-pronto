@@ -1,0 +1,130 @@
+{
+  "provisorias": false,
+  "marca": {
+    "nome_profissional": "Michele Salaberry",
+    "nome_studio": "Michele Salaberry",
+    "especialidade": "especialista em beleza integrativa",
+    "cidade": "Guaíba",
+    "logo": "",
+    "favicon": "",
+    "cnpj": ""
+  },
+  "cores": {
+    "marca": "#8a6b2f",
+    "destaque": "#1f9d55",
+    "fundo_suave": ""
+  },
+  "contato": {
+    "whatsapp": "51981296042",
+    "whatsapp_exibicao": "(51) 98129-6042",
+    "mensagem_whatsapp": "Olá, Michele! Vi seu site e quero agendar uma avaliação.",
+    "instagram": "@michelesalaberry",
+    "endereco": "",
+    "mostrar_endereco": false,
+    "horario": "Com horário marcado."
+  },
+  "seo": {
+    "titulo": "Michele Salaberry | Reconstrução folicular 360º e beleza integrativa em Guaíba",
+    "descricao": "Tratamento que estimula o folículo para recuperar fios e autoestima, com atendimento personalizado do início ao fim."
+  },
+  "abertura": {
+    "titulo": "Reconstrução folicular 360º e beleza integrativa em Guaíba",
+    "texto": "Tratamento que estimula o folículo para recuperar fios e autoestima, com atendimento personalizado do início ao fim.",
+    "botao": "Agendar minha avaliação",
+    "foto": "",
+    "foto_no_topo": false,
+    "selo": {
+      "destaque": "Na área da saúde e da beleza",
+      "texto": " desde os anos 2000."
+    }
+  },
+  "secoes": {
+    "servicos_titulo": "Serviços",
+    "servicos_intro": "Todo atendimento começa por uma avaliação. Assim eu indico o que faz sentido para você.",
+    "etapas_titulo": "Como funciona o atendimento",
+    "resultados_titulo": "Resultados",
+    "resultados_intro": "Evolução real de clientes em tratamento folicular.",
+    "perguntas_titulo": "Dúvidas frequentes"
+  },
+  "servicos": [
+    {
+      "nome": "Reconstrução 360º Brows",
+      "descricao": "Para quem tem falhas ou fios ralos. Trabalha o folículo para estimular o crescimento dos fios e devolver volume à sobrancelha.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Consultoria de beleza",
+      "descricao": "Um olhar profissional sobre a sua rotina de cuidados, com orientações para realçar a sua beleza de forma prática.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    }
+  ],
+  "etapas": [
+    {
+      "titulo": "Avaliação",
+      "texto": "Conversamos sobre o que você quer e eu analiso a sua pele, os seus fios e o seu rosto."
+    },
+    {
+      "titulo": "Plano",
+      "texto": "Indico a técnica certa para o seu caso e explico cada passo antes de começar."
+    },
+    {
+      "titulo": "Sua aprovação",
+      "texto": "Você vê o desenho ou o plano e só seguimos quando estiver do seu jeito."
+    },
+    {
+      "titulo": "Atendimento",
+      "texto": "Procedimento feito com calma, materiais de qualidade e orientações de cuidado para casa."
+    }
+  ],
+  "resultados": [
+    {
+      "imagem": "resultado-1.jpg",
+      "legenda": "Tratamento folicular: antes e depois"
+    },
+    {
+      "imagem": "resultado-2.jpg",
+      "legenda": "Tratamento folicular: antes e depois"
+    }
+  ],
+  "sobre": {
+    "titulo": "Prazer, sou a Michele",
+    "foto": "retrato.jpg",
+    "texto": "Comecei a minha vida profissional como técnica de enfermagem e massoterapeuta, no início dos anos 2000. Me tornei mãe atípica e, com o tempo, percebi que precisava fazer algo que levasse mais saúde e bem-estar para as pessoas.\n\nEm 2009 comecei com dermocosméticos e encontrei o meu propósito: recuperar a autoestima e ensinar outras mulheres a conquistar independência financeira. Vi o quanto a reconstrução folicular faz bem para cada cliente no dia a dia. Hoje ofereço mais de uma técnica, e cada cliente escolhe a que faz mais sentido para si.",
+    "numeros": [],
+    "formacoes": [
+      "Técnica de enfermagem",
+      "Injetáveis sem agulha",
+      "Reconstrução 360º"
+    ]
+  },
+  "depoimentos": [],
+  "perguntas": [
+    {
+      "pergunta": "Como faço para agendar?",
+      "resposta": "É só clicar em qualquer botão de agendar deste site. Ele abre o meu WhatsApp com uma mensagem pronta, e combinamos o melhor horário."
+    },
+    {
+      "pergunta": "Preciso fazer uma avaliação antes?",
+      "resposta": "Sim. Na avaliação eu analiso o seu caso e indico a técnica que vai dar o melhor resultado para você."
+    },
+    {
+      "pergunta": "Quais são os cuidados depois do procedimento?",
+      "resposta": "Cada procedimento tem os seus cuidados. Você sai do atendimento com todas as orientações explicadas."
+    },
+    {
+      "pergunta": "Qualquer pessoa pode fazer?",
+      "resposta": "Gestantes, lactantes e pessoas com algumas condições de saúde podem precisar esperar. Na avaliação eu verifico o seu caso com segurança."
+    }
+  ],
+  "final": {
+    "titulo": "Vamos cuidar de você?",
+    "texto": "Me chama no WhatsApp e escolhemos juntas o melhor horário para a sua avaliação.",
+    "botao": "Agendar minha avaliação"
+  }
+}

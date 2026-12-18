@@ -1,0 +1,186 @@
+{
+  "provisorias": false,
+  "marca": {
+    "nome_profissional": "Juliana Sousa",
+    "nome_studio": "Studio Juliana Linda Beauty",
+    "especialidade": "especialista em sobrancelhas, lábios e cílios",
+    "cidade": "São Paulo",
+    "logo": "logo.png",
+    "favicon": "",
+    "cnpj": ""
+  },
+  "cores": {
+    "marca": "#8a7045",
+    "destaque": "#1f9d55",
+    "fundo_suave": ""
+  },
+  "contato": {
+    "whatsapp": "11910785781",
+    "whatsapp_exibicao": "(11) 91078-5781",
+    "mensagem_whatsapp": "Olá, Juliana! Vi seu site e quero agendar uma avaliação.",
+    "instagram": "@julianalindabeauty",
+    "endereco": "Avenida Ministro Petrônio Portela, 595, sala 3, Moinho Velho, São Paulo, SP, 02959-000",
+    "mostrar_endereco": true,
+    "horario": "Quarta a sábado, das 9h às 17h."
+  },
+  "seo": {
+    "titulo": "Studio Juliana Linda Beauty | Micropigmentação de sobrancelhas, lábios e cílios em São Paulo",
+    "descricao": "Fio a fio, nanoblading, micropigmentação labial e extensão de cílios, com o cuidado de quem já fez mais de 30 formações."
+  },
+  "abertura": {
+    "titulo": "Micropigmentação de sobrancelhas, lábios e cílios em São Paulo",
+    "texto": "Fio a fio, nanoblading, micropigmentação labial e extensão de cílios, com o cuidado de quem já fez mais de 30 formações.",
+    "botao": "Agendar minha avaliação",
+    "foto": "",
+    "foto_no_topo": false,
+    "selo": {
+      "destaque": "Mais de 8 anos de experiência",
+      "texto": " e mais de 30 formações."
+    }
+  },
+  "secoes": {
+    "servicos_titulo": "Serviços",
+    "servicos_intro": "Todo atendimento começa por uma avaliação. Assim eu indico o que faz sentido para você.",
+    "etapas_titulo": "Como funciona o atendimento",
+    "resultados_titulo": "Resultados",
+    "resultados_intro": "Trabalhos reais feitos no meu studio.",
+    "perguntas_titulo": "Dúvidas frequentes"
+  },
+  "servicos": [
+    {
+      "nome": "Micropigmentação fio a fio",
+      "descricao": "Fios desenhados um a um, na direção dos seus pelos, para preencher falhas com aspecto natural.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Nanoblading",
+      "descricao": "Micropigmentação com fios ultrafinos, que imitam o pelo natural e preenchem falhas sem aspecto de tatuagem.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Micropigmentação labial",
+      "descricao": "Devolve cor e contorno aos lábios, com o tom escolhido junto com você, do mais discreto ao mais marcado.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Reconstrução 360º Brows",
+      "descricao": "Para quem tem falhas ou fios ralos. Trabalha o folículo para estimular o crescimento dos fios e devolver volume à sobrancelha.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Design de sobrancelhas",
+      "descricao": "Mapeamento do rosto e remoção só dos fios necessários, para um desenho que combina com você. Pode ser feito com henna ou coloração.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Brow lamination",
+      "descricao": "Alinha e fixa os fios na direção certa, deixando a sobrancelha mais cheia e penteada sem precisar de gel todo dia.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Extensão de cílios",
+      "descricao": "Fios aplicados um a um sobre os seus cílios para alongar e dar volume ao olhar, no estilo que você preferir.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    }
+  ],
+  "etapas": [
+    {
+      "titulo": "Avaliação",
+      "texto": "Conversamos sobre o que você quer e eu analiso a sua pele, os seus fios e o seu rosto."
+    },
+    {
+      "titulo": "Plano",
+      "texto": "Indico a técnica certa para o seu caso e explico cada passo antes de começar."
+    },
+    {
+      "titulo": "Sua aprovação",
+      "texto": "Você vê o desenho ou o plano e só seguimos quando estiver do seu jeito."
+    },
+    {
+      "titulo": "Atendimento",
+      "texto": "Procedimento feito com calma, materiais de qualidade e orientações de cuidado para casa."
+    }
+  ],
+  "resultados": [
+    {
+      "imagem": "resultado-1.jpg",
+      "legenda": "Sobrancelhas e extensão de cílios"
+    },
+    {
+      "imagem": "resultado-2.jpg",
+      "legenda": "Micropigmentação de sobrancelhas: antes e depois"
+    },
+    {
+      "imagem": "resultado-3.jpg",
+      "legenda": "Micropigmentação labial: antes e depois"
+    }
+  ],
+  "sobre": {
+    "titulo": "Prazer, sou a Juliana",
+    "foto": "",
+    "texto": "Sou formada em Administração de Empresas e atuei por 8 anos no mercado corporativo, até me sentir esgotada e insatisfeita. Em 2018 comecei na extensão de cílios, buscando liberdade financeira e mais qualidade de vida.\n\nForam mais de 30 formações entre cursos presenciais e online. Abri o meu primeiro studio em 2020 e comecei a dar cursos em 2021. Hoje, com mais de 8 anos de experiência, faço o que mais amo: cuidar da autoestima de muitas mulheres maravilhosas.",
+    "numeros": [
+      {
+        "valor": "+8 anos",
+        "rotulo": "de experiência"
+      },
+      {
+        "valor": "+30",
+        "rotulo": "formações"
+      }
+    ],
+    "formacoes": [
+      "Micropigmentação de sobrancelhas e labial",
+      "Colorimetria",
+      "Reconstrução de sobrancelhas",
+      "Remoção de micropigmentação",
+      "Extensão de cílios e lash lifting",
+      "Brow lamination e dermaplaning"
+    ]
+  },
+  "depoimentos": [],
+  "perguntas": [
+    {
+      "pergunta": "Como faço para agendar?",
+      "resposta": "É só clicar em qualquer botão de agendar deste site. Ele abre o meu WhatsApp com uma mensagem pronta, e combinamos o melhor horário."
+    },
+    {
+      "pergunta": "Preciso fazer uma avaliação antes?",
+      "resposta": "Sim. Na avaliação eu analiso o seu caso e indico a técnica que vai dar o melhor resultado para você."
+    },
+    {
+      "pergunta": "Quais são os cuidados depois do procedimento?",
+      "resposta": "Cada procedimento tem os seus cuidados. Você sai do atendimento com todas as orientações explicadas."
+    },
+    {
+      "pergunta": "Qualquer pessoa pode fazer?",
+      "resposta": "Gestantes, lactantes e pessoas com algumas condições de saúde podem precisar esperar. Na avaliação eu verifico o seu caso com segurança."
+    }
+  ],
+  "final": {
+    "titulo": "Vamos cuidar de você?",
+    "texto": "Me chama no WhatsApp e escolhemos juntas o melhor horário para a sua avaliação.",
+    "botao": "Agendar minha avaliação"
+  }
+}

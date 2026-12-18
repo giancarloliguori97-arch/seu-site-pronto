@@ -27,8 +27,9 @@ function luminancia(hex) {
   return 0.2126 * r + 0.7152 * g + 0.0722 * b;
 }
 
-function linkZap(numero, mensagem) {
-  const n = String(numero || "").replace(/\D/g, "");
+function linkZap(numero, mensagem, ddi = "55") {
+  let n = String(numero || "").replace(/\D/g, "");
+  if (!n.startsWith(ddi)) n = ddi + n;
   return `https://wa.me/${n}?text=${encodeURIComponent(mensagem || "")}`;
 }
 
@@ -63,7 +64,9 @@ function gerar(slug) {
   const img = (arquivo, nomeProv, rotulo, w = 800, h = 1000) =>
     arquivo && existentes.has(arquivo) ? `imagens/${arquivo}` : provisoria(destino, nomeProv, rotulo, w, h, cor);
 
-  const zap = (msg) => linkZap(d.contato.whatsapp, msg || d.contato.mensagem_whatsapp);
+  const zap = (msg) => linkZap(d.contato.whatsapp, msg || d.contato.mensagem_whatsapp, d.contato.ddi || "55");
+  const T = { agendar: "Agendar", ...(d.textos || {}) };
+  const semProvisoria = d.provisorias === false;
   const destaque = d.cores?.destaque || "#1f9d55";
   const marcaEscura = misturar(cor, "#000000", 0.22);
   const contraste = luminancia(cor) > 0.45 ? "#2a1f1c" : "#ffffff";
@@ -76,16 +79,16 @@ function gerar(slug) {
     ["resultados", "Resultados", d.resultados?.length],
     ["sobre", "Sobre mim", true],
     ["duvidas", "Dúvidas", d.perguntas?.length],
-    ["onde", "Onde atendo", true],
+    ["onde", (d.textos && d.textos.onde) || "Onde atendo", true],
   ].filter((n) => n[2]);
 
   const logo = d.marca.logo && existentes.has(d.marca.logo)
     ? `<img src="imagens/${esc(d.marca.logo)}" alt="${esc(d.marca.nome_studio)}">`
-    : `<span>${esc(d.marca.nome_studio)}</span>`;
+    : `<span>${esc(d.marca.nome_topo || d.marca.nome_studio)}</span>`;
 
   const servicosHtml = (d.servicos || []).map((sv, i) => `
-        <article class="servico">
-          <img src="${img(sv.imagem, `servico-${i + 1}`, sv.nome, 600, 600)}" alt="${esc(sv.nome)}" loading="lazy" width="180" height="180">
+        <article class="servico${!sv.imagem && semProvisoria ? " servico--sem-foto" : ""}">
+          ${!sv.imagem && semProvisoria ? "" : `<img src="${img(sv.imagem, `servico-${i + 1}`, sv.nome, 600, 600)}" alt="${esc(sv.nome)}" loading="lazy" width="180" height="180">`}
           <div>
             <h3>${esc(sv.nome)}</h3>
             <p>${esc(sv.descricao)}</p>
@@ -117,19 +120,20 @@ function gerar(slug) {
   const formacoesHtml = (d.sobre.formacoes || []).map((f) => `<li>${esc(f)}</li>`).join("");
 
   const end = d.contato.endereco;
-  const mapa = end ? `https://www.google.com/maps?q=${encodeURIComponent(end)}&output=embed` : "";
+  const mostrarEnd = end && d.contato.mostrar_endereco !== false;
+  const mapa = mostrarEnd && d.contato.mapa !== false ? `https://www.google.com/maps?q=${encodeURIComponent(end)}&output=embed` : "";
   const ano = new Date().getFullYear();
 
   const html = `<!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="${esc(d.idioma || "pt-BR")}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${esc(d.seo?.titulo || `${d.marca.nome_studio} | ${d.marca.cidade}`)}</title>
+<title>${esc(d.seo?.titulo || `${d.marca.nome_studio}${d.marca.cidade ? ` | ${d.marca.cidade}` : ""}`)}</title>
 <meta name="description" content="${esc(d.seo?.descricao || d.abertura.texto)}">
 <meta property="og:title" content="${esc(d.seo?.titulo || d.marca.nome_studio)}">
 <meta property="og:description" content="${esc(d.seo?.descricao || d.abertura.texto)}">
-<meta property="og:image" content="${img(d.abertura.foto, "retrato", "Sua foto aqui")}">
+${d.sobre.foto ? `<meta property="og:image" content="imagens/${esc(d.sobre.foto)}">` : ""}
 ${d.marca.favicon && existentes.has(d.marca.favicon) ? `<link rel="icon" href="imagens/${esc(d.marca.favicon)}">` : ""}
 <link rel="stylesheet" href="estilo.css">
 <style>:root{--destaque:${destaque};--destaque-contraste:${luminancia(destaque) > 0.45 ? "#2a1f1c" : "#ffffff"};--marca:${cor};--marca-escura:${marcaEscura};--marca-contraste:${contraste};--pele:${pele};}</style>
@@ -140,7 +144,7 @@ ${d.marca.favicon && existentes.has(d.marca.favicon) ? `<link rel="icon" href="i
   <div class="container">
     <a class="topo__logo" href="#inicio" aria-label="${esc(d.marca.nome_studio)}, início">${logo}</a>
     <nav aria-label="Seções">${nav.map(([id, rot]) => `<a href="#${id}">${rot}</a>`).join("")}</nav>
-    <a class="botao" href="${zap()}" target="_blank" rel="noopener">${iconeZap}<span>Agendar</span></a>
+    <a class="botao" href="${zap()}" target="_blank" rel="noopener">${iconeZap}<span>${esc(T.agendar)}</span></a>
   </div>
 </header>
 
@@ -148,7 +152,8 @@ ${d.marca.favicon && existentes.has(d.marca.favicon) ? `<link rel="icon" href="i
   <section class="abertura">
     <div class="container">
       ${d.abertura.foto_no_topo ? `<img class="abertura__foto" src="${img(d.abertura.foto, "retrato", "Sua foto aqui")}" alt="${esc(d.marca.nome_profissional)}" width="200" height="250" fetchpriority="high">` : ""}
-      <p class="abertura__nome">${esc(d.marca.nome_profissional)}, ${esc(d.marca.especialidade)} em ${esc(d.marca.cidade)}</p>
+      ${d.marca.logo && existentes.has(d.marca.logo) ? `<img class="abertura__logo" src="imagens/${esc(d.marca.logo)}" alt="${esc(d.marca.nome_studio)}">` : ""}
+      <p class="abertura__nome">${esc(d.marca.nome_profissional)}, ${esc(d.marca.especialidade)}${d.marca.cidade ? ` em ${esc(d.marca.cidade)}` : ""}</p>
       <h1>${esc(d.abertura.titulo)}</h1>
       ${fio}
       <p class="abertura__texto">${esc(d.abertura.texto)}</p>
@@ -192,8 +197,8 @@ ${d.marca.favicon && existentes.has(d.marca.favicon) ? `<link rel="icon" href="i
   </section>` : ""}
 
   <section class="secao" id="sobre">
-    <div class="container sobre">
-      <img src="${img(d.sobre.foto, "sobre", "Foto no studio")}" alt="${esc(d.marca.nome_profissional)} no studio" loading="lazy" width="640" height="800">
+    <div class="container sobre${!d.sobre.foto && semProvisoria ? " sobre--sem-foto" : ""}">
+      ${!d.sobre.foto && semProvisoria ? "" : `<img src="${img(d.sobre.foto, "sobre", "Foto no studio")}" alt="${esc(d.marca.nome_profissional)}" loading="lazy" width="640" height="800">`}
       <div class="sobre__texto">
         <h2>${esc(d.sobre.titulo || `Prazer, sou ${d.marca.nome_profissional}`)}</h2>
         ${paragrafos(d.sobre.texto)}
@@ -222,14 +227,14 @@ ${d.marca.favicon && existentes.has(d.marca.favicon) ? `<link rel="icon" href="i
   <section class="secao secao--pele" id="onde">
     <div class="container local">
       <div>
-        <h2>Onde atendo</h2>
+        <h2>${esc(T.onde || "Onde atendo")}</h2>
         <dl>
-          ${end ? `<dt>Endereço</dt><dd>${esc(end)}</dd>` : ""}
-          ${d.contato.horario ? `<dt>Horário</dt><dd>${esc(d.contato.horario)}</dd>` : ""}
+          ${mostrarEnd ? `<dt>Endereço</dt><dd>${esc(end)}</dd>` : (d.marca.cidade || d.contato.local_texto) ? `<dt>Local</dt><dd>${esc(d.contato.local_texto || `Atendimento em ${d.marca.cidade}. O endereço é enviado no agendamento.`)}</dd>` : ""}
+          ${d.contato.horario ? `<dt>${esc(T.horario || "Horário")}</dt><dd>${esc(d.contato.horario)}</dd>` : ""}
           <dt>WhatsApp</dt><dd><a href="${zap()}" target="_blank" rel="noopener">${esc(d.contato.whatsapp_exibicao || d.contato.whatsapp)}</a></dd>
           ${d.contato.instagram ? `<dt>Instagram</dt><dd><a href="https://instagram.com/${esc(d.contato.instagram.replace("@", ""))}" target="_blank" rel="noopener">${esc(d.contato.instagram)}</a></dd>` : ""}
         </dl>
-        <a class="botao" href="${zap()}" target="_blank" rel="noopener">${iconeZap}Agendar pelo WhatsApp</a>
+        <a class="botao" href="${zap()}" target="_blank" rel="noopener">${iconeZap}${esc(T.agendar_zap || "Agendar pelo WhatsApp")}</a>
       </div>
       ${mapa ? `<iframe src="${mapa}" title="Mapa: ${esc(end)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>` : ""}
     </div>

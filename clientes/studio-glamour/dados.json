@@ -1,0 +1,160 @@
+{
+  "provisorias": false,
+  "marca": {
+    "nome_profissional": "Sónia França",
+    "nome_studio": "Studio Glamour For You",
+    "especialidade": "esteticista",
+    "cidade": "Mem Martins",
+    "logo": "logo.png",
+    "favicon": "",
+    "cnpj": ""
+  },
+  "cores": {
+    "marca": "#94693a",
+    "destaque": "#1f9d55",
+    "fundo_suave": ""
+  },
+  "contato": {
+    "whatsapp": "938435752",
+    "whatsapp_exibicao": "+351 938 435 752",
+    "mensagem_whatsapp": "Olá, Sónia! Vi o seu site e quero marcar uma avaliação.",
+    "instagram": "@studioglamourforyou",
+    "endereco": "Rua Ribeiro dos Reis, n.º 3, Loja A, 2725-175 Mem Martins, Portugal",
+    "mostrar_endereco": true,
+    "horario": "Segunda a sábado, das 10h às 19h.",
+    "ddi": "351"
+  },
+  "seo": {
+    "titulo": "Studio Glamour For You | Micropigmentação de sobrancelhas e lábios em Mem Martins",
+    "descricao": "Sobrancelhas definidas e lábios com cor, com técnicas que respeitam os seus traços e um resultado natural."
+  },
+  "abertura": {
+    "titulo": "Micropigmentação de sobrancelhas e lábios em Mem Martins",
+    "texto": "Sobrancelhas definidas e lábios com cor, com técnicas que respeitam os seus traços e um resultado natural.",
+    "botao": "Marcar a minha avaliação",
+    "foto": "",
+    "foto_no_topo": false,
+    "selo": {
+      "destaque": "Mais de 30 formações",
+      "texto": " em estética."
+    }
+  },
+  "secoes": {
+    "servicos_titulo": "Serviços",
+    "servicos_intro": "Todos os atendimentos começam com uma avaliação, para escolhermos a técnica certa para si.",
+    "etapas_titulo": "Como funciona",
+    "resultados_titulo": "Resultados",
+    "resultados_intro": "Trabalhos reais feitos no studio.",
+    "perguntas_titulo": "Perguntas frequentes"
+  },
+  "servicos": [
+    {
+      "nome": "Design de sobrancelhas",
+      "descricao": "Mapeamento do rosto e remoção apenas dos pelos necessários, para um desenho que combina consigo.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Micropigmentação esfumada (shadow)",
+      "descricao": "Efeito de sombra suave, como uma sobrancelha levemente maquilhada, que dá definição e preenche falhas.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Reconstrução 360º Brows",
+      "descricao": "Para quem tem falhas ou pelos finos. Trabalha o folículo para estimular o crescimento e devolver volume à sobrancelha.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Micropigmentação labial",
+      "descricao": "Devolve cor e contorno aos lábios, com o tom escolhido em conjunto, do mais discreto ao mais marcado.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    }
+  ],
+  "etapas": [
+    {
+      "titulo": "Avaliação",
+      "texto": "Conversamos sobre o que procura e analiso a sua pele, os seus pelos e o seu rosto."
+    },
+    {
+      "titulo": "Plano",
+      "texto": "Indico a técnica mais adequada e explico cada passo antes de começar."
+    },
+    {
+      "titulo": "A sua aprovação",
+      "texto": "Vê o desenho ao espelho e só avançamos quando estiver ao seu gosto."
+    },
+    {
+      "titulo": "Procedimento",
+      "texto": "Atendimento feito com calma, bons materiais e indicações de cuidados para casa."
+    }
+  ],
+  "resultados": [
+    {
+      "imagem": "resultado-1.jpg",
+      "legenda": "Micropigmentação de sobrancelhas"
+    },
+    {
+      "imagem": "resultado-2.jpg",
+      "legenda": "Micropigmentação labial"
+    }
+  ],
+  "sobre": {
+    "titulo": "Prazer, sou a Sónia",
+    "foto": "retrato.jpg",
+    "texto": "Comecei na área em 2009, com a formação de pedicure, por curiosidade, e nunca mais parei.\n\nHoje tenho mais de 30 formações em várias áreas da estética e estou sempre a aprender, para deixar as minhas clientes cada dia mais bonitas e confiantes.",
+    "numeros": [
+      {
+        "valor": "Desde 2009",
+        "rotulo": "na estética"
+      },
+      {
+        "valor": "+30",
+        "rotulo": "formações"
+      }
+    ],
+    "formacoes": [
+      "Esteticista"
+    ]
+  },
+  "depoimentos": [],
+  "perguntas": [
+    {
+      "pergunta": "Como faço a marcação?",
+      "resposta": "Basta carregar em qualquer botão de marcar deste site. Abre o meu WhatsApp com uma mensagem pronta e combinamos o melhor horário."
+    },
+    {
+      "pergunta": "Preciso de fazer uma avaliação antes?",
+      "resposta": "Sim. Na avaliação analiso o seu caso e indico a técnica que vai dar o melhor resultado."
+    },
+    {
+      "pergunta": "Que cuidados devo ter depois?",
+      "resposta": "Cada procedimento tem os seus cuidados. Sai do atendimento com todas as indicações explicadas."
+    },
+    {
+      "pergunta": "Qualquer pessoa pode fazer?",
+      "resposta": "Grávidas, mulheres a amamentar e pessoas com algumas condições de saúde podem ter de esperar. Na avaliação confirmo o seu caso com segurança."
+    }
+  ],
+  "final": {
+    "titulo": "Vamos cuidar de si?",
+    "texto": "Fale comigo pelo WhatsApp e escolhemos o melhor horário para a sua avaliação.",
+    "botao": "Marcar a minha avaliação"
+  },
+  "idioma": "pt-PT",
+  "textos": {
+    "agendar": "Marcar",
+    "agendar_zap": "Marcar pelo WhatsApp",
+    "onde": "Onde estou"
+  }
+}

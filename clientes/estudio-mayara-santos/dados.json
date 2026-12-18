@@ -1,0 +1,154 @@
+{
+  "provisorias": false,
+  "marca": {
+    "nome_profissional": "Mayara Santos",
+    "nome_studio": "Estúdio Mayara Santos",
+    "especialidade": "designer de sobrancelhas",
+    "cidade": "São José do Rio Preto",
+    "logo": "",
+    "favicon": "",
+    "cnpj": ""
+  },
+  "cores": {
+    "marca": "#9c6458",
+    "destaque": "#1f9d55",
+    "fundo_suave": ""
+  },
+  "contato": {
+    "whatsapp": "17991874571",
+    "whatsapp_exibicao": "(17) 99187-4571",
+    "mensagem_whatsapp": "Olá, Mayara! Vi seu site e quero agendar uma avaliação.",
+    "instagram": "@mayarasantos.cabeleireira",
+    "endereco": "",
+    "mostrar_endereco": false,
+    "horario": "Terça a sábado, das 9h às 18h."
+  },
+  "seo": {
+    "titulo": "Estúdio Mayara Santos | Design de sobrancelhas com henna em São José do Rio Preto",
+    "descricao": "Sobrancelhas desenhadas com cuidado para o seu rosto, para você sair do atendimento feliz com o que vê no espelho."
+  },
+  "abertura": {
+    "titulo": "Design de sobrancelhas com henna em São José do Rio Preto",
+    "texto": "Sobrancelhas desenhadas com cuidado para o seu rosto, para você sair do atendimento feliz com o que vê no espelho.",
+    "botao": "Agendar minha avaliação",
+    "foto": "",
+    "foto_no_topo": false,
+    "selo": null
+  },
+  "secoes": {
+    "servicos_titulo": "Serviços",
+    "servicos_intro": "Todo atendimento começa por uma avaliação. Assim eu indico o que faz sentido para você.",
+    "etapas_titulo": "Como funciona o atendimento",
+    "resultados_titulo": "Resultados",
+    "resultados_intro": "Trabalhos reais feitos no meu studio.",
+    "perguntas_titulo": "Dúvidas frequentes"
+  },
+  "servicos": [
+    {
+      "nome": "Design de sobrancelhas com henna",
+      "descricao": "Mapeamento do rosto, remoção só dos fios necessários e henna para preencher e definir o desenho.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Brow lamination",
+      "descricao": "Alinha e fixa os fios na direção certa, deixando a sobrancelha mais cheia e penteada sem precisar de gel todo dia.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Reconstrução 360º Brows",
+      "descricao": "Para quem tem falhas ou fios ralos. Trabalha o folículo para estimular o crescimento dos fios e devolver volume à sobrancelha.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Micropigmentação labial",
+      "descricao": "Devolve cor e contorno aos lábios, com o tom escolhido junto com você, do mais discreto ao mais marcado.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Despigmentação de sobrancelhas",
+      "descricao": "Clareia ou remove micropigmentações antigas que ficaram com cor ou formato indesejado, preparando para um novo desenho.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    }
+  ],
+  "etapas": [
+    {
+      "titulo": "Avaliação",
+      "texto": "Conversamos sobre o que você quer e eu analiso a sua pele, os seus fios e o seu rosto."
+    },
+    {
+      "titulo": "Plano",
+      "texto": "Indico a técnica certa para o seu caso e explico cada passo antes de começar."
+    },
+    {
+      "titulo": "Sua aprovação",
+      "texto": "Você vê o desenho ou o plano e só seguimos quando estiver do seu jeito."
+    },
+    {
+      "titulo": "Atendimento",
+      "texto": "Procedimento feito com calma, materiais de qualidade e orientações de cuidado para casa."
+    }
+  ],
+  "resultados": [
+    {
+      "imagem": "resultado-1.jpg",
+      "legenda": "Design de sobrancelhas"
+    },
+    {
+      "imagem": "resultado-2.jpg",
+      "legenda": "Sobrancelhas definidas"
+    },
+    {
+      "imagem": "resultado-3.jpg",
+      "legenda": "Design com henna"
+    }
+  ],
+  "sobre": {
+    "titulo": "Prazer, sou a Mayara",
+    "foto": "retrato.jpg",
+    "texto": "Quase tudo o que aprendi na vida começou da vontade de fazer bem feito em mim mesma. Com as sobrancelhas foi assim: um dia fizeram um trabalho que me deixou muito decepcionada, e eu decidi aprender para que isso não acontecesse mais.\n\nFiz o curso, e o que era para ser só para mim virou profissão e mais uma paixão. Hoje o que eu mais gosto é ver a cliente feliz quando termino a sobrancelha. Sou cabeleireira, designer de sobrancelhas, e para mim o céu é o limite.",
+    "numeros": [],
+    "formacoes": [
+      "Cabeleireira",
+      "Design de sobrancelhas"
+    ]
+  },
+  "depoimentos": [],
+  "perguntas": [
+    {
+      "pergunta": "Como faço para agendar?",
+      "resposta": "É só clicar em qualquer botão de agendar deste site. Ele abre o meu WhatsApp com uma mensagem pronta, e combinamos o melhor horário."
+    },
+    {
+      "pergunta": "Preciso fazer uma avaliação antes?",
+      "resposta": "Sim. Na avaliação eu analiso o seu caso e indico a técnica que vai dar o melhor resultado para você."
+    },
+    {
+      "pergunta": "Quais são os cuidados depois do procedimento?",
+      "resposta": "Cada procedimento tem os seus cuidados. Você sai do atendimento com todas as orientações explicadas."
+    },
+    {
+      "pergunta": "Qualquer pessoa pode fazer?",
+      "resposta": "Gestantes, lactantes e pessoas com algumas condições de saúde podem precisar esperar. Na avaliação eu verifico o seu caso com segurança."
+    }
+  ],
+  "final": {
+    "titulo": "Vamos cuidar de você?",
+    "texto": "Me chama no WhatsApp e escolhemos juntas o melhor horário para a sua avaliação.",
+    "botao": "Agendar minha avaliação"
+  }
+}

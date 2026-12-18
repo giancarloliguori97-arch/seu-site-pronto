@@ -1,0 +1,130 @@
+{
+  "provisorias": false,
+  "marca": {
+    "nome_profissional": "Carolaine Fernandes",
+    "nome_studio": "Carolaine Fernandes Lash & Design",
+    "especialidade": "designer de sobrancelhas",
+    "cidade": "",
+    "logo": "logo.png",
+    "favicon": "",
+    "cnpj": ""
+  },
+  "cores": {
+    "marca": "#c94f22",
+    "destaque": "#1f9d55",
+    "fundo_suave": ""
+  },
+  "contato": {
+    "whatsapp": "37998748090",
+    "whatsapp_exibicao": "(37) 99874-8090",
+    "mensagem_whatsapp": "Olá, Carolaine! Vi seu site e quero agendar uma avaliação.",
+    "instagram": "@carolainef.lash",
+    "endereco": "Rua Floriano Peixoto, 504, Centro",
+    "mostrar_endereco": true,
+    "horario": "Segunda a sábado, das 8h às 19h.",
+    "mapa": false
+  },
+  "seo": {
+    "titulo": "Carolaine Fernandes Lash & Design | Design de sobrancelhas, brow lamination e Reconstrução 360º Brows",
+    "descricao": "Sobrancelhas desenhadas para o seu rosto, mais cheias e alinhadas, com resultado natural."
+  },
+  "abertura": {
+    "titulo": "Design de sobrancelhas, brow lamination e Reconstrução 360º Brows",
+    "texto": "Sobrancelhas desenhadas para o seu rosto, mais cheias e alinhadas, com resultado natural.",
+    "botao": "Agendar minha avaliação",
+    "foto": "",
+    "foto_no_topo": false,
+    "selo": {
+      "destaque": "Na área da beleza desde 2019.",
+      "texto": ""
+    }
+  },
+  "secoes": {
+    "servicos_titulo": "Serviços",
+    "servicos_intro": "Todo atendimento começa por uma avaliação. Assim eu indico o que faz sentido para você.",
+    "etapas_titulo": "Como funciona o atendimento",
+    "resultados_titulo": "Resultados",
+    "resultados_intro": "Trabalhos reais feitos no meu studio.",
+    "perguntas_titulo": "Dúvidas frequentes"
+  },
+  "servicos": [
+    {
+      "nome": "Design de sobrancelhas",
+      "descricao": "Mapeamento do rosto e remoção só dos fios necessários, para um desenho que combina com você. Pode ser feito com henna ou coloração.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Brow lamination",
+      "descricao": "Alinha e fixa os fios na direção certa, deixando a sobrancelha mais cheia e penteada sem precisar de gel todo dia.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Reconstrução 360º Brows",
+      "descricao": "Para quem tem falhas ou fios ralos. Trabalha o folículo para estimular o crescimento dos fios e devolver volume à sobrancelha.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    }
+  ],
+  "etapas": [
+    {
+      "titulo": "Avaliação",
+      "texto": "Conversamos sobre o que você quer e eu analiso a sua pele, os seus fios e o seu rosto."
+    },
+    {
+      "titulo": "Plano",
+      "texto": "Indico a técnica certa para o seu caso e explico cada passo antes de começar."
+    },
+    {
+      "titulo": "Sua aprovação",
+      "texto": "Você vê o desenho ou o plano e só seguimos quando estiver do seu jeito."
+    },
+    {
+      "titulo": "Atendimento",
+      "texto": "Procedimento feito com calma, materiais de qualidade e orientações de cuidado para casa."
+    }
+  ],
+  "resultados": [],
+  "sobre": {
+    "titulo": "Prazer, sou a Carolaine",
+    "foto": "retrato.jpg",
+    "texto": "Trabalho na área da beleza desde 2019. Tudo começou com a vontade de fazer uma micropigmentação em mim mesma. Foi aí que me interessei pelo mundo das sobrancelhas e decidi fazer o meu primeiro curso.\n\nDe lá para cá, sigo me especializando para embelezar olhares com um design feito sob medida para cada cliente.",
+    "numeros": [],
+    "formacoes": [
+      "Reconstrução de sobrancelhas",
+      "Design de sobrancelhas personalizado",
+      "Extensão de cílios"
+    ]
+  },
+  "depoimentos": [],
+  "perguntas": [
+    {
+      "pergunta": "Como faço para agendar?",
+      "resposta": "É só clicar em qualquer botão de agendar deste site. Ele abre o meu WhatsApp com uma mensagem pronta, e combinamos o melhor horário."
+    },
+    {
+      "pergunta": "Preciso fazer uma avaliação antes?",
+      "resposta": "Sim. Na avaliação eu analiso o seu caso e indico a técnica que vai dar o melhor resultado para você."
+    },
+    {
+      "pergunta": "Quais são os cuidados depois do procedimento?",
+      "resposta": "Cada procedimento tem os seus cuidados. Você sai do atendimento com todas as orientações explicadas."
+    },
+    {
+      "pergunta": "Qualquer pessoa pode fazer?",
+      "resposta": "Gestantes, lactantes e pessoas com algumas condições de saúde podem precisar esperar. Na avaliação eu verifico o seu caso com segurança."
+    }
+  ],
+  "final": {
+    "titulo": "Vamos cuidar de você?",
+    "texto": "Me chama no WhatsApp e escolhemos juntas o melhor horário para a sua avaliação.",
+    "botao": "Agendar minha avaliação"
+  }
+}

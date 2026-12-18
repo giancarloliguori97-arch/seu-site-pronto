@@ -1,0 +1,181 @@
+{
+  "provisorias": false,
+  "marca": {
+    "nome_profissional": "Simone Moraes",
+    "nome_studio": "Simone Moraes Beauty",
+    "especialidade": "especialista em beleza",
+    "cidade": "Porto Alegre",
+    "logo": "logo.png",
+    "favicon": "",
+    "cnpj": ""
+  },
+  "cores": {
+    "marca": "#2a211c",
+    "destaque": "#1f9d55",
+    "fundo_suave": ""
+  },
+  "contato": {
+    "whatsapp": "51991044676",
+    "whatsapp_exibicao": "(51) 99104-4676",
+    "mensagem_whatsapp": "Olá, Simone! Vi seu site e quero agendar uma avaliação.",
+    "instagram": "@simoraes_makeup",
+    "endereco": "Rua Vidal de Negreiros, 830, São José, Porto Alegre, RS",
+    "mostrar_endereco": true,
+    "horario": "Segunda a sábado, das 8h às 20h."
+  },
+  "seo": {
+    "titulo": "Simone Moraes Beauty | Sobrancelhas, cílios e pele em Porto Alegre",
+    "descricao": "Design, brow lamination, nanoblading, Reconstrução 360º Brows, cílios e maquiagem, tudo em um só studio."
+  },
+  "abertura": {
+    "titulo": "Sobrancelhas, cílios e pele em Porto Alegre",
+    "texto": "Design, brow lamination, nanoblading, Reconstrução 360º Brows, cílios e maquiagem, tudo em um só studio.",
+    "botao": "Agendar minha avaliação",
+    "foto": "",
+    "foto_no_topo": false,
+    "selo": null
+  },
+  "secoes": {
+    "servicos_titulo": "Serviços",
+    "servicos_intro": "Todo atendimento começa por uma avaliação. Assim eu indico o que faz sentido para você.",
+    "etapas_titulo": "Como funciona o atendimento",
+    "resultados_titulo": "Resultados",
+    "resultados_intro": "Trabalhos reais feitos no meu studio.",
+    "perguntas_titulo": "Dúvidas frequentes"
+  },
+  "servicos": [
+    {
+      "nome": "Design de sobrancelhas",
+      "descricao": "Mapeamento do rosto e remoção só dos fios necessários, para um desenho que combina com você. Pode ser feito com henna ou coloração.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Brow lamination",
+      "descricao": "Alinha e fixa os fios na direção certa, deixando a sobrancelha mais cheia e penteada sem precisar de gel todo dia.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Nanoblading",
+      "descricao": "Micropigmentação com fios ultrafinos, que imitam o pelo natural e preenchem falhas sem aspecto de tatuagem.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Reconstrução 360º Brows",
+      "descricao": "Para quem tem falhas ou fios ralos. Trabalha o folículo para estimular o crescimento dos fios e devolver volume à sobrancelha.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Despigmentação de sobrancelhas",
+      "descricao": "Clareia ou remove micropigmentações antigas que ficaram com cor ou formato indesejado, preparando para um novo desenho.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Lash design e lash lifting",
+      "descricao": "Extensão de cílios fio a fio ou curvatura dos seus próprios cílios, para um olhar aberto sem rímel.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Limpeza de pele e dermaplaning",
+      "descricao": "Limpeza profunda e esfoliação que removem impurezas e células mortas, deixando a pele uniforme e pronta para a maquiagem.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Maquiagem social e artística",
+      "descricao": "Maquiagem para eventos, ensaios e ocasiões especiais, pensada para valorizar os seus traços.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    }
+  ],
+  "etapas": [
+    {
+      "titulo": "Avaliação",
+      "texto": "Conversamos sobre o que você quer e eu analiso a sua pele, os seus fios e o seu rosto."
+    },
+    {
+      "titulo": "Plano",
+      "texto": "Indico a técnica certa para o seu caso e explico cada passo antes de começar."
+    },
+    {
+      "titulo": "Sua aprovação",
+      "texto": "Você vê o desenho ou o plano e só seguimos quando estiver do seu jeito."
+    },
+    {
+      "titulo": "Atendimento",
+      "texto": "Procedimento feito com calma, materiais de qualidade e orientações de cuidado para casa."
+    }
+  ],
+  "resultados": [
+    {
+      "imagem": "resultado-1.jpg",
+      "legenda": "Sobrancelhas e cílios"
+    },
+    {
+      "imagem": "resultado-2.jpg",
+      "legenda": "Brow lamination"
+    },
+    {
+      "imagem": "resultado-3.jpg",
+      "legenda": "Sobrancelhas e cílios"
+    }
+  ],
+  "sobre": {
+    "titulo": "Prazer, sou a Simone",
+    "foto": "retrato.jpg",
+    "texto": "Trabalhei por anos na enfermagem como instrumentadora cirúrgica. Quando tive meus dois meninos, um bem pertinho do outro, deixei o hospital para ter mais tempo para eles e procurei uma profissão com horários mais livres. Fiz o meu primeiro curso de maquiagem e comecei no salão onde tinha sido recepcionista.\n\nNunca gostei de fazer uma coisa só: amo tudo que transforma e aumenta a autoestima através de um trabalho bem feito. Fui me especializando em sobrancelhas, cílios e pele. Na pandemia atendi a domicílio, depois dividi espaço com uma amiga, e hoje tenho o meu próprio studio. Investi em micropigmentação, reconstrução e despigmentação porque as minhas clientes precisavam, e sigo me atualizando em todos os serviços.",
+    "numeros": [],
+    "formacoes": [
+      "Instrumentadora cirúrgica",
+      "Maquiadora",
+      "Lash design",
+      "Design de sobrancelhas",
+      "Limpeza de pele e dermaplaning"
+    ]
+  },
+  "depoimentos": [],
+  "perguntas": [
+    {
+      "pergunta": "Como faço para agendar?",
+      "resposta": "É só clicar em qualquer botão de agendar deste site. Ele abre o meu WhatsApp com uma mensagem pronta, e combinamos o melhor horário."
+    },
+    {
+      "pergunta": "Preciso fazer uma avaliação antes?",
+      "resposta": "Sim. Na avaliação eu analiso o seu caso e indico a técnica que vai dar o melhor resultado para você."
+    },
+    {
+      "pergunta": "Quais são os cuidados depois do procedimento?",
+      "resposta": "Cada procedimento tem os seus cuidados. Você sai do atendimento com todas as orientações explicadas."
+    },
+    {
+      "pergunta": "Qualquer pessoa pode fazer?",
+      "resposta": "Gestantes, lactantes e pessoas com algumas condições de saúde podem precisar esperar. Na avaliação eu verifico o seu caso com segurança."
+    }
+  ],
+  "final": {
+    "titulo": "Vamos cuidar de você?",
+    "texto": "Me chama no WhatsApp e escolhemos juntas o melhor horário para a sua avaliação.",
+    "botao": "Agendar minha avaliação"
+  }
+}

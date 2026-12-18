@@ -1,0 +1,166 @@
+{
+  "provisorias": false,
+  "marca": {
+    "nome_profissional": "Franscisleidy Queiroz",
+    "nome_studio": "Franscisleidy Queiroz Biomedicina Estética",
+    "especialidade": "biomédica esteta",
+    "cidade": "Pirapora",
+    "logo": "",
+    "favicon": "",
+    "cnpj": "",
+    "nome_topo": "Franscisleidy Queiroz"
+  },
+  "cores": {
+    "marca": "#8f6128",
+    "destaque": "#1f9d55",
+    "fundo_suave": ""
+  },
+  "contato": {
+    "whatsapp": "38991259469",
+    "whatsapp_exibicao": "(38) 99125-9469",
+    "mensagem_whatsapp": "Olá, Franscisleidy! Vi seu site e quero agendar uma avaliação.",
+    "instagram": "@franscisleidy",
+    "endereco": "Rua Maria Ribeiro de Souza, 24, São João, Pirapora, MG, 39272-384",
+    "mostrar_endereco": true,
+    "horario": "Somente com horário marcado."
+  },
+  "seo": {
+    "titulo": "Franscisleidy Queiroz Biomedicina Estética | Biomedicina estética em Pirapora: sobrancelhas, cílios e pele",
+    "descricao": "Reconstrução 360º Brows, design, extensão de cílios e tratamentos de pele com o olhar técnico de uma biomédica."
+  },
+  "abertura": {
+    "titulo": "Biomedicina estética em Pirapora: sobrancelhas, cílios e pele",
+    "texto": "Reconstrução 360º Brows, design, extensão de cílios e tratamentos de pele com o olhar técnico de uma biomédica.",
+    "botao": "Agendar minha avaliação",
+    "foto": "",
+    "foto_no_topo": false,
+    "selo": {
+      "destaque": "Biomédica",
+      "texto": " pós-graduada em Estética e Cosmetologia."
+    }
+  },
+  "secoes": {
+    "servicos_titulo": "Serviços",
+    "servicos_intro": "Todo atendimento começa por uma avaliação. Assim eu indico o que faz sentido para você.",
+    "etapas_titulo": "Como funciona o atendimento",
+    "resultados_titulo": "Resultados",
+    "resultados_intro": "Trabalhos reais feitos no meu studio.",
+    "perguntas_titulo": "Dúvidas frequentes"
+  },
+  "servicos": [
+    {
+      "nome": "Reconstrução 360º Brows",
+      "descricao": "Para quem tem falhas ou fios ralos. Trabalha o folículo para estimular o crescimento dos fios e devolver volume à sobrancelha.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Design de sobrancelhas",
+      "descricao": "Mapeamento do rosto e remoção só dos fios necessários, para um desenho que combina com você. Pode ser feito com henna ou coloração.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Extensão de cílios",
+      "descricao": "Fios aplicados um a um sobre os seus cílios para alongar e dar volume ao olhar, no estilo que você preferir.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Limpeza de pele",
+      "descricao": "Limpeza profunda que remove impurezas, cravos e oleosidade, com cuidados escolhidos para o seu tipo de pele.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Dermaplaning",
+      "descricao": "Esfoliação que remove células mortas e a penugem do rosto, deixando a pele mais lisa e luminosa.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Ventosaterapia",
+      "descricao": "Técnica de sucção que ativa a circulação, alivia tensões e complementa tratamentos estéticos.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    }
+  ],
+  "etapas": [
+    {
+      "titulo": "Avaliação",
+      "texto": "Conversamos sobre o que você quer e eu analiso a sua pele, os seus fios e o seu rosto."
+    },
+    {
+      "titulo": "Plano",
+      "texto": "Indico a técnica certa para o seu caso e explico cada passo antes de começar."
+    },
+    {
+      "titulo": "Sua aprovação",
+      "texto": "Você vê o desenho ou o plano e só seguimos quando estiver do seu jeito."
+    },
+    {
+      "titulo": "Atendimento",
+      "texto": "Procedimento feito com calma, materiais de qualidade e orientações de cuidado para casa."
+    }
+  ],
+  "resultados": [
+    {
+      "imagem": "resultado-1.jpg",
+      "legenda": "Reconstrução de sobrancelhas, 20 dias após a 1ª sessão"
+    },
+    {
+      "imagem": "resultado-2.jpg",
+      "legenda": "Design de sobrancelhas"
+    },
+    {
+      "imagem": "resultado-3.jpg",
+      "legenda": "Limpeza de pele"
+    }
+  ],
+  "sobre": {
+    "titulo": "Prazer, sou a Franscisleidy",
+    "foto": "retrato.jpg",
+    "texto": "Sempre gostei da área da beleza. Durante a graduação em Biomedicina conheci mais a fundo a estética e decidi trilhar esse caminho.\n\nA cada novo aprendizado me realizo mais, e levo para cada atendimento o cuidado técnico da biomedicina junto com o olhar para a beleza de cada cliente.",
+    "numeros": [],
+    "formacoes": [
+      "Graduada em Biomedicina",
+      "Pós-graduada em Estética e Cosmetologia"
+    ]
+  },
+  "depoimentos": [],
+  "perguntas": [
+    {
+      "pergunta": "Como faço para agendar?",
+      "resposta": "É só clicar em qualquer botão de agendar deste site. Ele abre o meu WhatsApp com uma mensagem pronta, e combinamos o melhor horário."
+    },
+    {
+      "pergunta": "Preciso fazer uma avaliação antes?",
+      "resposta": "Sim. Na avaliação eu analiso o seu caso e indico a técnica que vai dar o melhor resultado para você."
+    },
+    {
+      "pergunta": "Quais são os cuidados depois do procedimento?",
+      "resposta": "Cada procedimento tem os seus cuidados. Você sai do atendimento com todas as orientações explicadas."
+    },
+    {
+      "pergunta": "Qualquer pessoa pode fazer?",
+      "resposta": "Gestantes, lactantes e pessoas com algumas condições de saúde podem precisar esperar. Na avaliação eu verifico o seu caso com segurança."
+    }
+  ],
+  "final": {
+    "titulo": "Vamos cuidar de você?",
+    "texto": "Me chama no WhatsApp e escolhemos juntas o melhor horário para a sua avaliação.",
+    "botao": "Agendar minha avaliação"
+  }
+}

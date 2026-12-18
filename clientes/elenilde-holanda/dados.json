@@ -1,0 +1,142 @@
+{
+  "provisorias": false,
+  "marca": {
+    "nome_profissional": "Elenilde Holanda",
+    "nome_studio": "Elenilde Holanda Estética Avançada",
+    "especialidade": "estética avançada",
+    "cidade": "Teresina",
+    "logo": "",
+    "favicon": "",
+    "cnpj": "",
+    "nome_topo": "Elenilde Holanda"
+  },
+  "cores": {
+    "marca": "#1f5a63",
+    "destaque": "#1f9d55",
+    "fundo_suave": ""
+  },
+  "contato": {
+    "whatsapp": "86999628015",
+    "whatsapp_exibicao": "(86) 99962-8015",
+    "mensagem_whatsapp": "Olá, Elenilde! Vi seu site e quero agendar uma avaliação.",
+    "instagram": "@elenilde_holanda",
+    "endereco": "Avenida Elias João Tajra, 1170, Business Medical Center, sala 41, Teresina, PI",
+    "mostrar_endereco": true,
+    "horario": "Segunda a sexta, das 8h às 19h. Sábado, das 8h às 14h."
+  },
+  "seo": {
+    "titulo": "Elenilde Holanda Estética Avançada | Estética facial, corporal e sobrancelhas em Teresina",
+    "descricao": "Tratamentos para estrias, celulite e pele, além de design e Reconstrução 360º Brows, com atendimento seguro e personalizado."
+  },
+  "abertura": {
+    "titulo": "Estética facial, corporal e sobrancelhas em Teresina",
+    "texto": "Tratamentos para estrias, celulite e pele, além de design e Reconstrução 360º Brows, com atendimento seguro e personalizado.",
+    "botao": "Agendar minha avaliação",
+    "foto": "",
+    "foto_no_topo": false,
+    "selo": {
+      "destaque": "Técnica em Estética",
+      "texto": " e acadêmica de Biomedicina."
+    }
+  },
+  "secoes": {
+    "servicos_titulo": "Serviços",
+    "servicos_intro": "Todo atendimento começa por uma avaliação. Assim eu indico o que faz sentido para você.",
+    "etapas_titulo": "Como funciona o atendimento",
+    "resultados_titulo": "Resultados",
+    "resultados_intro": "Trabalhos reais feitos no meu studio.",
+    "perguntas_titulo": "Dúvidas frequentes"
+  },
+  "servicos": [
+    {
+      "nome": "Estética facial e corporal",
+      "descricao": "Tratamentos para estrias, celulite, flacidez e cuidados com a pele do rosto, planejados a partir de uma avaliação individual.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Design de sobrancelhas",
+      "descricao": "Mapeamento do rosto e remoção só dos fios necessários, para um desenho que combina com você. Pode ser feito com henna ou coloração.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Reconstrução 360º Brows",
+      "descricao": "Para quem tem falhas ou fios ralos. Trabalha o folículo para estimular o crescimento dos fios e devolver volume à sobrancelha.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    }
+  ],
+  "etapas": [
+    {
+      "titulo": "Avaliação",
+      "texto": "Conversamos sobre o que você quer e eu analiso a sua pele, os seus fios e o seu rosto."
+    },
+    {
+      "titulo": "Plano",
+      "texto": "Indico a técnica certa para o seu caso e explico cada passo antes de começar."
+    },
+    {
+      "titulo": "Sua aprovação",
+      "texto": "Você vê o desenho ou o plano e só seguimos quando estiver do seu jeito."
+    },
+    {
+      "titulo": "Atendimento",
+      "texto": "Procedimento feito com calma, materiais de qualidade e orientações de cuidado para casa."
+    }
+  ],
+  "resultados": [
+    {
+      "imagem": "resultado-1.jpg",
+      "legenda": "Tratamento de estrias"
+    },
+    {
+      "imagem": "resultado-2.jpg",
+      "legenda": "Tratamento de estrias"
+    },
+    {
+      "imagem": "resultado-3.jpg",
+      "legenda": "Tratamento corporal"
+    }
+  ],
+  "sobre": {
+    "titulo": "Prazer, sou a Elenilde",
+    "foto": "retrato.jpg",
+    "texto": "Minha trajetória na estética nasceu do desejo de cuidar das pessoas e contribuir para a beleza, a autoestima e o bem-estar de cada uma. Comecei como maquiadora e designer de sobrancelhas, e foi aí que descobri a minha paixão pela profissão.\n\nPara evoluir, cursei o Técnico em Estética e hoje sou acadêmica de Biomedicina. À frente da Elenilde Holanda Estética Avançada, sigo me aperfeiçoando para oferecer tratamentos seguros, personalizados e humanizados. Para mim, estética vai muito além da aparência: é sobre cuidar de pessoas e transformar a autoestima.",
+    "numeros": [],
+    "formacoes": [
+      "Técnico em Estética, Senac PI",
+      "Acadêmica de Biomedicina"
+    ]
+  },
+  "depoimentos": [],
+  "perguntas": [
+    {
+      "pergunta": "Como faço para agendar?",
+      "resposta": "É só clicar em qualquer botão de agendar deste site. Ele abre o meu WhatsApp com uma mensagem pronta, e combinamos o melhor horário."
+    },
+    {
+      "pergunta": "Preciso fazer uma avaliação antes?",
+      "resposta": "Sim. Na avaliação eu analiso o seu caso e indico a técnica que vai dar o melhor resultado para você."
+    },
+    {
+      "pergunta": "Quais são os cuidados depois do procedimento?",
+      "resposta": "Cada procedimento tem os seus cuidados. Você sai do atendimento com todas as orientações explicadas."
+    },
+    {
+      "pergunta": "Qualquer pessoa pode fazer?",
+      "resposta": "Gestantes, lactantes e pessoas com algumas condições de saúde podem precisar esperar. Na avaliação eu verifico o seu caso com segurança."
+    }
+  ],
+  "final": {
+    "titulo": "Vamos cuidar de você?",
+    "texto": "Me chama no WhatsApp e escolhemos juntas o melhor horário para a sua avaliação.",
+    "botao": "Agendar minha avaliação"
+  }
+}

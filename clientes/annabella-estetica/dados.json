@@ -1,0 +1,165 @@
+{
+  "provisorias": false,
+  "marca": {
+    "nome_profissional": "Ana Souza",
+    "nome_studio": "Annabella Estética",
+    "especialidade": "especialista em sobrancelhas",
+    "cidade": "Guaraci",
+    "logo": "logo.png",
+    "favicon": "",
+    "cnpj": ""
+  },
+  "cores": {
+    "marca": "#a35e69",
+    "destaque": "#1f9d55",
+    "fundo_suave": ""
+  },
+  "contato": {
+    "whatsapp": "17996314296",
+    "whatsapp_exibicao": "(17) 99631-4296",
+    "mensagem_whatsapp": "Olá, Ana! Vi seu site e quero agendar uma avaliação.",
+    "instagram": "@annabellaestetica_",
+    "endereco": "Avenida Valter José Mendes, 100, Lhen Nicolau, Guaraci, SP, 15420-372",
+    "mostrar_endereco": true,
+    "horario": "Segunda a sábado, das 9h às 19h."
+  },
+  "seo": {
+    "titulo": "Annabella Estética | Sobrancelhas, micropigmentação e estética em Guaraci",
+    "descricao": "Design, micropigmentação fio a fio e Reconstrução 360º Brows para sobrancelhas naturais, além de depilação e cuidados com a pele."
+  },
+  "abertura": {
+    "titulo": "Sobrancelhas, micropigmentação e estética em Guaraci",
+    "texto": "Design, micropigmentação fio a fio e Reconstrução 360º Brows para sobrancelhas naturais, além de depilação e cuidados com a pele.",
+    "botao": "Agendar minha avaliação",
+    "foto": "",
+    "foto_no_topo": false,
+    "selo": {
+      "destaque": "13 anos de profissão.",
+      "texto": ""
+    }
+  },
+  "secoes": {
+    "servicos_titulo": "Serviços",
+    "servicos_intro": "Todo atendimento começa por uma avaliação. Assim eu indico o que faz sentido para você.",
+    "etapas_titulo": "Como funciona o atendimento",
+    "resultados_titulo": "Resultados",
+    "resultados_intro": "Trabalhos reais feitos no meu studio.",
+    "perguntas_titulo": "Dúvidas frequentes"
+  },
+  "servicos": [
+    {
+      "nome": "Design de sobrancelhas",
+      "descricao": "Mapeamento do rosto e remoção só dos fios necessários, para um desenho que combina com você. Pode ser feito com henna ou coloração.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Micropigmentação fio a fio",
+      "descricao": "Fios desenhados um a um, na direção dos seus pelos, para preencher falhas com aspecto natural.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Reconstrução 360º Brows",
+      "descricao": "Para quem tem falhas ou fios ralos. Trabalha o folículo para estimular o crescimento dos fios e devolver volume à sobrancelha.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Epilação a laser e com cera",
+      "descricao": "Remoção de pelos com laser ou cera, de acordo com a sua pele e a região a tratar.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    },
+    {
+      "nome": "Técnicas faciais",
+      "descricao": "Tratamentos para cuidar da pele do rosto, escolhidos depois de uma avaliação do seu tipo de pele.",
+      "duracao": "",
+      "durabilidade": "",
+      "preco": "",
+      "imagem": ""
+    }
+  ],
+  "etapas": [
+    {
+      "titulo": "Avaliação",
+      "texto": "Conversamos sobre o que você quer e eu analiso a sua pele, os seus fios e o seu rosto."
+    },
+    {
+      "titulo": "Plano",
+      "texto": "Indico a técnica certa para o seu caso e explico cada passo antes de começar."
+    },
+    {
+      "titulo": "Sua aprovação",
+      "texto": "Você vê o desenho ou o plano e só seguimos quando estiver do seu jeito."
+    },
+    {
+      "titulo": "Atendimento",
+      "texto": "Procedimento feito com calma, materiais de qualidade e orientações de cuidado para casa."
+    }
+  ],
+  "resultados": [
+    {
+      "imagem": "resultado-1.jpg",
+      "legenda": "Design de sobrancelhas"
+    },
+    {
+      "imagem": "resultado-2.jpg",
+      "legenda": "Marcação do desenho"
+    },
+    {
+      "imagem": "resultado-3.jpg",
+      "legenda": "Sobrancelha finalizada"
+    }
+  ],
+  "sobre": {
+    "titulo": "Prazer, sou a Ana",
+    "foto": "retrato.jpg",
+    "texto": "Tenho 13 anos de profissão. Comecei como manicure e, em 2012, fui estudar sobrancelhas e depilação para aumentar a renda. Foi aí que me apaixonei pelas sobrancelhas, e desde então não parei mais de estudar.\n\nMinha filha Isabella, daí o nome Annabella, sempre me apoiou e quis fazer parte desse sonho. Hoje ela estuda estética e ama cuidar da pele. Formamos uma boa dupla e procuramos sempre o melhor para as nossas clientes.",
+    "numeros": [
+      {
+        "valor": "13 anos",
+        "rotulo": "de profissão"
+      }
+    ],
+    "formacoes": [
+      "Design de sobrancelhas",
+      "Micropigmentação",
+      "Reconstrução de sobrancelhas",
+      "Depilação a laser e com cera",
+      "Técnicas faciais"
+    ]
+  },
+  "depoimentos": [],
+  "perguntas": [
+    {
+      "pergunta": "Como faço para agendar?",
+      "resposta": "É só clicar em qualquer botão de agendar deste site. Ele abre o meu WhatsApp com uma mensagem pronta, e combinamos o melhor horário."
+    },
+    {
+      "pergunta": "Preciso fazer uma avaliação antes?",
+      "resposta": "Sim. Na avaliação eu analiso o seu caso e indico a técnica que vai dar o melhor resultado para você."
+    },
+    {
+      "pergunta": "Quais são os cuidados depois do procedimento?",
+      "resposta": "Cada procedimento tem os seus cuidados. Você sai do atendimento com todas as orientações explicadas."
+    },
+    {
+      "pergunta": "Qualquer pessoa pode fazer?",
+      "resposta": "Gestantes, lactantes e pessoas com algumas condições de saúde podem precisar esperar. Na avaliação eu verifico o seu caso com segurança."
+    }
+  ],
+  "final": {
+    "titulo": "Vamos cuidar de você?",
+    "texto": "Me chama no WhatsApp e escolhemos juntas o melhor horário para a sua avaliação.",
+    "botao": "Agendar minha avaliação"
+  }
+}
